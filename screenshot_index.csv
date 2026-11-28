@@ -1,0 +1,74 @@
+Folder,Sequence,Description,Original ZIP,Original filename
+01_VPC_Networking,1,VPC overview and details,VPC.zip,01-vpc-dashboard-details.png.png
+01_VPC_Networking,2,Private subnet,VPC.zip,02-private-subnet.png
+01_VPC_Networking,3,Public subnet,VPC.zip,03-public-subnet.png
+01_VPC_Networking,4,Internet Gateway,VPC.zip,04-IG.png
+01_VPC_Networking,5,Route tables,VPC.zip,05-route-table.png
+01_VPC_Networking,6,VPC resource map,VPC.zip,06-vpc-resource-map.png
+01_VPC_Networking,7,VPC resource map (second view),VPC.zip,07-vpc-resource-map.png
+01_VPC_Networking,8,Web server security group,VPC.zip,08-web-SG.png
+01_VPC_Networking,9,Private server security group,VPC.zip,09-private-SG.png
+01_VPC_Networking,10,VPC endpoint security group,VPC.zip,10-endpoint-SG.png
+01_VPC_Networking,11,Private subnet NACL association,VPC.zip,11-private-sub-ass.png
+01_VPC_Networking,12,Private Network ACL,VPC.zip,12-private-NACL.png
+01_VPC_Networking,13,Private NACL inbound rules,VPC.zip,13-private-NACL-IN.png
+01_VPC_Networking,14,Private NACL outbound rules,VPC.zip,14-private-NACL-OUT.png
+01_VPC_Networking,15,Public NACL inbound rules,VPC.zip,15-public-NACL-IN.png
+01_VPC_Networking,16,Public NACL outbound rules,VPC.zip,16-public-NACL-OUT.png
+01_VPC_Networking,17,Security group inbound rules,zip-2.zip,Screenshot 2026-11-27 002835.png
+01_VPC_Networking,18,Security group outbound rules,zip-2.zip,Screenshot 2026-11-27 002852.png
+01_VPC_Networking,19,Subnet details and route/network association,zip-4.zip,Screenshot 2026-11-23 004003.png
+01_VPC_Networking,20,Network ACL rules view,zip-4.zip,Screenshot 2026-11-23 004500.png
+02_VPC_Endpoints,1,Create VPC endpoint: endpoint settings,zip-3.zip,Screenshot 2026-11-23 013417.png
+02_VPC_Endpoints,2,Choose endpoint service,zip-3.zip,Screenshot 2026-11-23 013442.png
+02_VPC_Endpoints,3,Select endpoint subnets and security group,zip-3.zip,Screenshot 2026-11-23 013515.png
+02_VPC_Endpoints,4,Endpoint security group/policy settings,zip-3.zip,Screenshot 2026-11-23 013547.png
+02_VPC_Endpoints,5,VPC endpoint creation success,zip-3.zip,Screenshot 2026-11-23 013719.png
+02_VPC_Endpoints,6,VPC endpoints list,zip-3.zip,Screenshot 2026-11-23 013806.png
+02_VPC_Endpoints,7,VPC endpoints overview (later view),zip-3.zip,Screenshot 2026-11-23 020018.png
+03_IAM_Roles_and_Policies,1,CloudTrail IAM role details,zip-2.zip,Screenshot 2026-11-24 220431.png
+03_IAM_Roles_and_Policies,2,EC2-SSM role details,zip-4.zip,Screenshot 2026-11-22 235614.png
+03_IAM_Roles_and_Policies,3,IAM policy JSON/editor view,zip-4.zip,Screenshot 2026-11-23 025024.png
+03_IAM_Roles_and_Policies,4,CloudTrail IAM policy permissions,zip-4.zip,Screenshot 2026-11-24 220902.png
+04_EC2,1,EC2 launch instance: name and tags,zip-2.zip,Screenshot 2026-11-27 002610.png
+04_EC2,2,EC2 launch instance: application and OS image,zip-2.zip,Screenshot 2026-11-27 002624.png
+04_EC2,3,EC2 launch instance: instance type and key pair,zip-2.zip,Screenshot 2026-11-27 002640.png
+04_EC2,4,EC2 launch instance: network/storage details,zip-2.zip,Screenshot 2026-11-27 002651.png
+04_EC2,5,EC2 launch summary,zip-2.zip,Screenshot 2026-11-27 002719.png
+04_EC2,6,EC2 instances overview,zip-2.zip,Screenshot 2026-11-27 002806.png
+04_EC2,7,EC2 instances overview (later view),zip-2.zip,Screenshot 2026-11-27 002909.png
+04_EC2,8,EC2 launch: network settings,zip-4.zip,Screenshot 2026-11-23 001521.png
+04_EC2,9,EC2 launch: advanced details,zip-4.zip,Screenshot 2026-11-23 001534.png
+04_EC2,10,EC2 launch: review/launch configuration,zip-4.zip,Screenshot 2026-11-23 001603.png
+05_SSM_and_Session_Manager,1,Systems Manager Fleet Manager,zip-3.zip,Screenshot 2026-11-23 014517.png
+05_SSM_and_Session_Manager,2,Connect to Linux instance with SSM,zip-3.zip,Screenshot 2026-11-23 014943.png
+05_SSM_and_Session_Manager,3,SSM connection method selection,zip-3.zip,Screenshot 2026-11-23 020235.png
+06_S3,1,Create S3 bucket,zip-3.zip,Screenshot 2026-11-23 022334.png
+06_S3,2,S3 object ownership settings,zip-3.zip,Screenshot 2026-11-23 022402.png
+06_S3,3,S3 bucket versioning,zip-3.zip,Screenshot 2026-11-23 022422.png
+06_S3,4,S3 default encryption,zip-3.zip,Screenshot 2026-11-23 022439.png
+06_S3,5,S3 bucket policy JSON,zip-3.zip,Screenshot 2026-11-23 023506.png
+06_S3,6,S3 bucket policy review/validation,zip-3.zip,Screenshot 2026-11-23 023538.png
+06_S3,7,S3 bucket versioning/configuration view,zip-4.zip,Screenshot 2026-11-23 024558.png
+06_S3,8,S3 bucket policy text view,zip-4.zip,Screenshot 2026-11-23 025006.png
+07_KMS,1,KMS key automatic rotation settings,zip-3.zip,Screenshot 2026-11-23 021445.png
+07_KMS,2,KMS key details,zip-3.zip,Screenshot 2026-11-23 021513.png
+08_CloudTrail,1,CloudTrail trails list,zip-2.zip,Screenshot 2026-11-24 213618.png
+08_CloudTrail,2,CloudTrail edit trail settings,zip-2.zip,cloudtrail-edit.png
+08_CloudTrail,3,CloudTrail trail details,zip-4.zip,Screenshot 2026-11-24 221328.png
+08_CloudTrail,4,CloudTrail management events,zip-4.zip,Screenshot 2026-11-24 223359.png
+09_CloudWatch,1,CloudWatch log group details,zip-2.zip,Screenshot 2026-11-24 221827.png
+09_CloudWatch,2,CloudWatch log streams,zip-2.zip,Screenshot 2026-11-24 221855.png
+09_CloudWatch,3,CloudWatch log retention setting,zip-2.zip,Screenshot 2026-11-24 222101.png
+09_CloudWatch,4,CloudWatch alarms overview,zip-2.zip,Screenshot 2026-11-24 231214.png
+09_CloudWatch,5,CloudWatch log groups,zip-4.zip,Screenshot 2026-11-24 221725.png
+09_CloudWatch,6,CloudWatch alarm metric configuration,zip-4.zip,Screenshot 2026-11-24 231246.png
+10_AWS_Config,1,AWS Config setup review,zip-2.zip,Screenshot 2026-11-24 230853.png
+10_AWS_Config,2,AWS Config recording settings,zip-4.zip,Screenshot 2026-11-24 230619.png
+10_AWS_Config,3,AWS Config delivery channel,zip-4.zip,Screenshot 2026-11-24 230640.png
+11_Terminal_and_Connectivity_Tests,1,Terminal screenshot (dark/low-content view),zip-3.zip,Screenshot 2026-11-23 020458.png
+11_Terminal_and_Connectivity_Tests,2,Terminal connectivity commands/output,zip-3.zip,Screenshot 2026-11-23 020517.png
+11_Terminal_and_Connectivity_Tests,3,Terminal output / connectivity troubleshooting,zip-4.zip,Screenshot 2026-11-23 010251.png
+11_Terminal_and_Connectivity_Tests,4,Terminal commands/output,zip-4.zip,Screenshot 2026-11-23 010935.png
+11_Troubleshooting,1,Browser error: This site cannot be reached,zip-4.zip,Screenshot 2026-11-23 003752.png
+11_Troubleshooting,2,Browser test of project website,zip-4.zip,Screenshot 2026-11-23 011528.png
